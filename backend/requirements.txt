@@ -1,6 +1,6 @@
 fastapi==0.143.5
 uvicorn[standard]==0.54.0
-sqlalchemy==2.0.55
+sqlalchemy==2.0.58
 alembic==1.13.3
 psycopg2-binary==2.9.13
 pydantic-settings==2.5.2
